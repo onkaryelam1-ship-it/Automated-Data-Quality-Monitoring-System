@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+.env
+.vscode/
+.idea/
+logs/
+**/logs/**
+.data/
+data/
+notebooks/.ipynb_checkpoints/
+*.sqlite3
+*.db
